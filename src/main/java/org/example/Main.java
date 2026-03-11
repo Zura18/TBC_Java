@@ -36,7 +36,7 @@ public class Main {
                 System.out.println("Login Successful");
                 break;
             }
-            else if (attempts > 0 && !username.equals("admin") && !password.equals("123")){
+            else if (attempts > 0 && !username.equals("admin") || !password.equals("123")){
                 attempts--;
 
                 if (password.length()<1){
